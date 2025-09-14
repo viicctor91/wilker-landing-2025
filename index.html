@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestão de iPhones - Wilker iPhones</title>
+    <meta name="description" content="O sistema definitivo para gerenciar sua loja de iPhones. Controle vendas, estoque, financeiro e clientes em um só lugar.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo-wilker.svg" alt="Wilker iPhones" class="logo">
+            </div>
+            <div class="nav-menu">
+                <a href="#hero" class="nav-link">Início</a>
+                <a href="#about" class="nav-link">Sistema</a>
+                <a href="#demo" class="nav-link">Demonstração</a>
+                <a href="#pricing" class="nav-link">Investimento</a>
+                <a href="#contact" class="nav-link">Contato</a>
+            </div>
+            <div class="nav-cta">
+                <a href="https://wa.me/5573999792250?text=Olá! Quero conhecer o sistema de gestão de iPhones. Preciso de mais informações!" class="btn-whatsapp" target="_blank">
+                    <i class="fab fa-whatsapp"></i> Falar Agora
+                </a>
+            </div>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <div class="mobile-menu-content">
+            <a href="#hero" class="nav-link">Início</a>
+            <a href="#about" class="nav-link">Sistema</a>
+            <a href="#demo" class="nav-link">Demonstração</a>
+            <a href="#pricing" class="nav-link">Investimento</a>
+            <a href="#contact" class="nav-link">Contato</a>
+            <a href="https://wa.me/5573999792250?text=Olá! Quero conhecer o sistema de gestão de iPhones. Preciso de mais informações!" class="btn-whatsapp" target="_blank">
+                <i class="fab fa-whatsapp"></i> Falar Agora
+            </a>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>Sistema Exclusivo</span>
+                </div>
+                <h1 class="hero-title">
+                    Sistema de Gestão Completo para <span class="highlight">Loja de iPhones</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Desenvolvemos um sistema personalizado com controle de vendas, estoque, financeiro e clientes. 
+                    Solução profissional com custo de produção de R$ 4.000 e manutenção de R$ 350/mês.
+                </p>
+                <div class="hero-cta">
+                    <a href="https://wa.me/5573999792250?text=Quero meu sistema! Preciso transformar minha loja de iPhones com tecnologia profissional." class="btn-primary" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Quero meu sistema
+                    </a>
+                    <div class="btn-row">
+                        <a href="#demo" class="btn-secondary">
+                            <i class="fas fa-play"></i>
+                            Ver Demonstração
+                        </a>
+                        <a href="solicitacoes.html" class="btn-tertiary">
+                            <i class="fas fa-plus-circle"></i>
+                            Solicitar Funcionalidade
+                        </a>
+                    </div>
+                </div>
+
+                <!-- ✅ Estatísticas corrigidas com ícones -->
+                <div class="hero-stats">
+                    <div class="stat">
+                        <i class="fas fa-cogs"></i>
+                        <span class="stat-number">+10</span>
+                        <span class="stat-label">Funcionalidades<br>Customizadas</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-check-circle"></i>
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Personalizado</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-infinity"></i>
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">Melhorias<br>Infinitas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="mockup-container">
+                    <div class="laptop-mockup">
+                        <div class="laptop-screen">
+                            <div class="system-preview">
+                                <div class="preview-header">
+                                    <div class="preview-logo">📱</div>
+                                    <h3>Sistema Wilker</h3>
+                                </div>
+                                <div class="dashboard-cards">
+                                    <div class="mini-card">
+                                        <span class="mini-label">Vendas Hoje</span>
+                                        <span class="mini-value">R$ 28.450</span>
+                                    </div>
+                                    <div class="mini-card">
+                                        <span class="mini-label">Estoque</span>
+                                        <span class="mini-value">89 iPhones</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="mobile-preview">
+                                <div class="mobile-header">📱 Wilker App</div>
+                                <div class="mobile-stats">
+                                    <div class="mobile-stat">💰 R$ 15.2k</div>
+                                    <div class="mobile-stat">📦 45 itens</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Proposta de Desenvolvimento</h2>
+                <p class="section-subtitle">
+                    Sistema web personalizado para gestão completa de loja de iPhones, desenvolvido sob medida para suas necessidades específicas.
+                </p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-boxes"></i>
+                    </div>
+                    <h3>📦 Controle de Estoque</h3>
+                    <p>Gerencie todos os iPhones com localização por cidade, códigos únicos e alertas automáticos de baixo estoque.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>🛒 Gestão de Vendas</h3>
+                    <p>Sistema completo de vendas com parcelamentos e crediário interno personalizado para sua loja.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>💵 Controle Financeiro</h3>
+                    <p>Acompanhe margem de lucro em cada venda, relatórios detalhados e análise de performance em tempo real.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>👤 Cadastro de Clientes</h3>
+                    <p>Base completa de clientes com histórico de compras, preferências e sistema de fidelização integrado.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+                    <h3>🔔 Cobranças Automáticas</h3>
+                    <p>Sistema automatizado de cobrança via WhatsApp com mensagens personalizadas e lembretes inteligentes.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-file-pdf"></i>
+                    </div>
+                    <h3>📑 Recibos em PDF</h3>
+                    <p>Gere recibos personalizados em PDF com a identidade visual da sua loja de forma automática.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>🔄 Sistema de Trocas</h3>
+                    <p>Controle completo de trocas de iPhones com entrada e saída, histórico e margem de lucro calculada.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>🌐 Domínio Próprio</h3>
+                    <p>Seu sistema com domínio personalizado incluso, dando mais credibilidade ao seu negócio.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>📧 E-mail Corporativo</h3>
+                    <p>E-mail profissional com seu domínio próprio para comunicação empresarial de alto nível.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>🔐 Segurança Total</h3>
+                    <p>Seus dados protegidos com criptografia avançada, backups automáticos e controle de acesso.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>🔧 Melhorias Infinitas</h3>
+                    <p>Possibilidade de mudanças e melhorias constantes, adaptando o sistema às suas necessidades.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo Section -->
+    <section id="demo" class="demo">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Funcionalidades do Sistema</h2>
+                <p class="section-subtitle">
+                    Principais telas e recursos que serão desenvolvidos
+                </p>
+            </div>
+            <div class="demo-grid">
+                <div class="demo-card">
+                    <div class="demo-screen">
+                        <svg class="mockup-screen" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background -->
+                            <rect width="400" height="300" fill="#1a1a1a" rx="8"/>
+                            <!-- Header -->
+                            <rect x="0" y="0" width="400" height="50" fill="#2a2a2a"/>
+                            <text x="20" y="30" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Dashboard - Wilker iPhones</text>
+                            <circle cx="360" cy="25" r="8" fill="#00e0b0"/>
+                            
+                            <!-- Metrics Cards -->
+                            <rect x="20" y="70" width="90" height="60" fill="#2a2a2a" rx="6"/>
+                            <text x="25" y="90" fill="#888" font-family="Inter" font-size="10">Vendas Hoje</text>
+                            <text x="25" y="110" fill="#00e0b0" font-family="Inter" font-size="16" font-weight="700">R$ 8.450</text>
+                            
+                            <rect x="130" y="70" width="90" height="60" fill="#2a2a2a" rx="6"/>
+                            <text x="135" y="90" fill="#888" font-family="Inter" font-size="10">Lucro</text>
+                            <text x="135" y="110" fill="#00e0b0" font-family="Inter" font-size="16" font-weight="700">R$ 3.280</text>
+                            
+                            <rect x="240" y="70" width="90" height="60" fill="#2a2a2a" rx="6"/>
+                            <text x="245" y="90" fill="#888" font-family="Inter" font-size="10">Estoque</text>
+                            <text x="245" y="110" fill="#00e0b0" font-family="Inter" font-size="16" font-weight="700">47 itens</text>
+                            
+                            <!-- Chart Area -->
+                            <rect x="20" y="150" width="360" height="120" fill="#2a2a2a" rx="6"/>
+                            <text x="25" y="170" fill="#ffffff" font-family="Inter" font-size="12" font-weight="600">Vendas dos Últimos 7 Dias</text>
+                            
+                            <!-- Simple Chart Bars -->
+                            <rect x="40" y="200" width="15" height="40" fill="#00e0b0" opacity="0.7"/>
+                            <rect x="70" y="190" width="15" height="50" fill="#00e0b0" opacity="0.8"/>
+                            <rect x="100" y="180" width="15" height="60" fill="#00e0b0"/>
+                            <rect x="130" y="195" width="15" height="45" fill="#00e0b0" opacity="0.9"/>
+                            <rect x="160" y="185" width="15" height="55" fill="#00e0b0" opacity="0.8"/>
+                            <rect x="190" y="175" width="15" height="65" fill="#00e0b0"/>
+                            <rect x="220" y="170" width="15" height="70" fill="#00e0b0"/>
+                            
+                            <!-- Chart Labels -->
+                            <text x="45" y="255" fill="#888" font-family="Inter" font-size="8">Seg</text>
+                            <text x="75" y="255" fill="#888" font-family="Inter" font-size="8">Ter</text>
+                            <text x="105" y="255" fill="#888" font-family="Inter" font-size="8">Qua</text>
+                            <text x="135" y="255" fill="#888" font-family="Inter" font-size="8">Qui</text>
+                            <text x="165" y="255" fill="#888" font-family="Inter" font-size="8">Sex</text>
+                            <text x="195" y="255" fill="#888" font-family="Inter" font-size="8">Sáb</text>
+                            <text x="225" y="255" fill="#888" font-family="Inter" font-size="8">Dom</text>
+                        </svg>
+                    </div>
+                    <h3>Dashboard Executivo</h3>
+                    <p>Métricas em tempo real do seu negócio</p>
+                </div>
+                <div class="demo-card">
+                    <div class="demo-screen">
+                        <svg class="mockup-screen" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background -->
+                            <rect width="400" height="300" fill="#1a1a1a" rx="8"/>
+                            <!-- Header -->
+                            <rect x="0" y="0" width="400" height="50" fill="#2a2a2a"/>
+                            <text x="20" y="30" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Controle de Estoque</text>
+                            <rect x="300" y="15" width="80" height="20" fill="#00e0b0" rx="10"/>
+                            <text x="340" y="27" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">+ Adicionar</text>
+                            
+                            <!-- Search Bar -->
+                            <rect x="20" y="65" width="360" height="30" fill="#2a2a2a" rx="15"/>
+                            <text x="35" y="83" fill="#888" font-family="Inter" font-size="12">🔍 Buscar iPhone...</text>
+                            
+                            <!-- Product List -->
+                            <!-- iPhone 15 Pro Max -->
+                            <rect x="20" y="110" width="360" height="35" fill="#2a2a2a" rx="6"/>
+                            <rect x="30" y="118" width="20" height="20" fill="#00e0b0" rx="3"/>
+                            <text x="60" y="130" fill="#ffffff" font-family="Inter" font-size="12" font-weight="500">iPhone 15 Pro Max 256GB</text>
+                            <text x="60" y="140" fill="#888" font-family="Inter" font-size="10">Titânio Natural</text>
+                            <rect x="320" y="118" width="50" height="18" fill="#00e0b0" rx="9"/>
+                            <text x="345" y="129" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">5 unid.</text>
+                            
+                            <!-- iPhone 14 -->
+                            <rect x="20" y="155" width="360" height="35" fill="#2a2a2a" rx="6"/>
+                            <rect x="30" y="163" width="20" height="20" fill="#00e0b0" rx="3"/>
+                            <text x="60" y="175" fill="#ffffff" font-family="Inter" font-size="12" font-weight="500">iPhone 14 128GB</text>
+                            <text x="60" y="185" fill="#888" font-family="Inter" font-size="10">Azul</text>
+                            <rect x="320" y="163" width="50" height="18" fill="#00e0b0" rx="9"/>
+                            <text x="345" y="174" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">12 unid.</text>
+                            
+                            <!-- iPhone 13 -->
+                            <rect x="20" y="200" width="360" height="35" fill="#2a2a2a" rx="6"/>
+                            <rect x="30" y="208" width="20" height="20" fill="#00e0b0" rx="3"/>
+                            <text x="60" y="220" fill="#ffffff" font-family="Inter" font-size="12" font-weight="500">iPhone 13 128GB</text>
+                            <text x="60" y="230" fill="#888" font-family="Inter" font-size="10">Rosa</text>
+                            <rect x="320" y="208" width="50" height="18" fill="#00e0b0" rx="9"/>
+                            <text x="345" y="219" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">8 unid.</text>
+                            
+                            <!-- iPhone 12 - Low Stock Alert -->
+                            <rect x="20" y="245" width="360" height="35" fill="#2a2a2a" rx="6" stroke="#ff6b6b" stroke-width="1"/>
+                            <rect x="30" y="253" width="20" height="20" fill="#ff6b6b" rx="3"/>
+                            <text x="60" y="265" fill="#ffffff" font-family="Inter" font-size="12" font-weight="500">iPhone 12 64GB</text>
+                            <text x="60" y="275" fill="#ff6b6b" font-family="Inter" font-size="10">⚠️ Estoque baixo</text>
+                            <rect x="320" y="253" width="50" height="18" fill="#ff6b6b" rx="9"/>
+                            <text x="345" y="264" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">2 unid.</text>
+                        </svg>
+                    </div>
+                    <h3>Gestão de Estoque</h3>
+                    <p>Controle preciso de todos os produtos</p>
+                </div>
+                <div class="demo-card">
+                    <div class="demo-screen">
+                        <svg class="mockup-screen" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background -->
+                            <rect width="400" height="300" fill="#1a1a1a" rx="8"/>
+                            <!-- Header -->
+                            <rect x="0" y="0" width="400" height="50" fill="#2a2a2a"/>
+                            <text x="20" y="30" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Vendas do Dia</text>
+                            <rect x="300" y="15" width="80" height="20" fill="#00e0b0" rx="10"/>
+                            <text x="340" y="27" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">Nova Venda</text>
+                            
+                            <!-- Summary Cards -->
+                            <rect x="20" y="65" width="110" height="40" fill="#2a2a2a" rx="6"/>
+                            <text x="25" y="80" fill="#888" font-family="Inter" font-size="10">Total Vendido</text>
+                            <text x="25" y="95" fill="#00e0b0" font-family="Inter" font-size="14" font-weight="700">R$ 13.500</text>
+                            
+                            <rect x="145" y="65" width="110" height="40" fill="#2a2a2a" rx="6"/>
+                            <text x="150" y="80" fill="#888" font-family="Inter" font-size="10">Vendas Hoje</text>
+                            <text x="150" y="95" fill="#00e0b0" font-family="Inter" font-size="14" font-weight="700">3 vendas</text>
+                            
+                            <rect x="270" y="65" width="110" height="40" fill="#2a2a2a" rx="6"/>
+                            <text x="275" y="80" fill="#888" font-family="Inter" font-size="10">Ticket Médio</text>
+                            <text x="275" y="95" fill="#00e0b0" font-family="Inter" font-size="14" font-weight="700">R$ 4.500</text>
+                            
+                            <!-- Sales List -->
+                            <text x="20" y="130" fill="#ffffff" font-family="Inter" font-size="12" font-weight="600">Vendas Recentes</text>
+                            
+                            <!-- Sale 1 -->
+                            <rect x="20" y="140" width="360" height="40" fill="#2a2a2a" rx="6"/>
+                            <circle cx="35" cy="160" r="8" fill="#00e0b0"/>
+                            <text x="50" y="155" fill="#ffffff" font-family="Inter" font-size="11" font-weight="500">#1234 - João Silva</text>
+                            <text x="50" y="168" fill="#888" font-family="Inter" font-size="9">iPhone 15 Pro Max • 14:30</text>
+                            <text x="350" y="160" fill="#00e0b0" font-family="Inter" font-size="12" font-weight="600" text-anchor="end">R$ 4.500</text>
+                            
+                            <!-- Sale 2 -->
+                            <rect x="20" y="190" width="360" height="40" fill="#2a2a2a" rx="6"/>
+                            <circle cx="35" cy="210" r="8" fill="#00e0b0"/>
+                            <text x="50" y="205" fill="#ffffff" font-family="Inter" font-size="11" font-weight="500">#1235 - Maria Santos</text>
+                            <text x="50" y="218" fill="#888" font-family="Inter" font-size="9">iPhone 14 • 12:15</text>
+                            <text x="350" y="210" fill="#00e0b0" font-family="Inter" font-size="12" font-weight="600" text-anchor="end">R$ 3.200</text>
+                            
+                            <!-- Sale 3 -->
+                            <rect x="20" y="240" width="360" height="40" fill="#2a2a2a" rx="6"/>
+                            <circle cx="35" cy="260" r="8" fill="#00e0b0"/>
+                            <text x="50" y="255" fill="#ffffff" font-family="Inter" font-size="11" font-weight="500">#1236 - Carlos Lima</text>
+                            <text x="50" y="268" fill="#888" font-family="Inter" font-size="9">iPhone 13 Pro • 10:45</text>
+                            <text x="350" y="260" fill="#00e0b0" font-family="Inter" font-size="12" font-weight="600" text-anchor="end">R$ 5.800</text>
+                        </svg>
+                    </div>
+                    <h3>Sistema de Vendas</h3>
+                    <p>Controle completo de todas as transações</p>
+                </div>
+                <div class="demo-card">
+                    <div class="demo-screen">
+                        <svg class="mockup-screen" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background -->
+                            <rect width="400" height="300" fill="#1a1a1a" rx="8"/>
+                            <!-- Header -->
+                            <rect x="0" y="0" width="400" height="50" fill="#2a2a2a"/>
+                            <text x="20" y="30" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Relatório Financeiro</text>
+                            <rect x="300" y="15" width="80" height="20" fill="#00e0b0" rx="10"/>
+                            <text x="340" y="27" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">Exportar</text>
+                            
+                            <!-- Period Selector -->
+                            <rect x="20" y="65" width="360" height="25" fill="#2a2a2a" rx="12"/>
+                            <rect x="25" y="68" width="60" height="19" fill="#00e0b0" rx="9"/>
+                            <text x="55" y="80" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">Hoje</text>
+                            <text x="110" y="80" fill="#888" font-family="Inter" font-size="10">Esta Semana</text>
+                            <text x="190" y="80" fill="#888" font-family="Inter" font-size="10">Este Mês</text>
+                            
+                            <!-- Financial Cards -->
+                            <rect x="20" y="105" width="170" height="70" fill="#2a2a2a" rx="8"/>
+                            <text x="30" y="125" fill="#888" font-family="Inter" font-size="12">💰 Receita Total</text>
+                            <text x="30" y="145" fill="#00e0b0" font-family="Inter" font-size="20" font-weight="700">R$ 28.450</text>
+                            <text x="30" y="160" fill="#888" font-family="Inter" font-size="10">+15% vs ontem</text>
+                            
+                            <rect x="210" y="105" width="170" height="70" fill="#2a2a2a" rx="8"/>
+                            <text x="220" y="125" fill="#888" font-family="Inter" font-size="12">📊 Custos</text>
+                            <text x="220" y="145" fill="#ff6b6b" font-family="Inter" font-size="20" font-weight="700">R$ 15.200</text>
+                            <text x="220" y="160" fill="#888" font-family="Inter" font-size="10">53% da receita</text>
+                            
+                            <!-- Profit Section -->
+                            <rect x="20" y="190" width="360" height="80" fill="#2a2a2a" rx="8"/>
+                            <text x="30" y="210" fill="#888" font-family="Inter" font-size="12">💵 Lucro Líquido</text>
+                            <text x="30" y="235" fill="#00e0b0" font-family="Inter" font-size="24" font-weight="800">R$ 13.250</text>
+                            <text x="30" y="250" fill="#888" font-family="Inter" font-size="10">Margem de lucro</text>
+                            <text x="30" y="265" fill="#00e0b0" font-family="Inter" font-size="16" font-weight="600">46.5%</text>
+                            
+                            <!-- Profit Indicator -->
+                            <rect x="300" y="200" width="70" height="60" fill="#00e0b0" rx="35" opacity="0.2"/>
+                            <text x="335" y="235" fill="#00e0b0" font-family="Inter" font-size="24" text-anchor="middle">📈</text>
+                        </svg>
+                    </div>
+                    <h3>Controle Financeiro</h3>
+                    <p>Análise completa de receitas e lucros</p>
+                </div>
+                <div class="demo-card">
+                    <div class="demo-screen">
+                        <svg class="mockup-screen" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background -->
+                            <rect width="400" height="300" fill="#1a1a1a" rx="8"/>
+                            <!-- Header -->
+                            <rect x="0" y="0" width="400" height="50" fill="#2a2a2a"/>
+                            <text x="20" y="30" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Catálogo de Produtos</text>
+                            <rect x="300" y="15" width="80" height="20" fill="#00e0b0" rx="10"/>
+                            <text x="340" y="27" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">Compartilhar</text>
+                            
+                            <!-- Product Image Area -->
+                            <rect x="20" y="70" width="150" height="180" fill="#2a2a2a" rx="8"/>
+                            <!-- iPhone Mockup -->
+                            <rect x="60" y="100" width="70" height="120" rx="15" fill="#333" stroke="#00e0b0" stroke-width="2"/>
+                            <circle cx="95" cy="115" r="3" fill="#00e0b0"/>
+                            <rect x="85" y="200" width="20" height="3" rx="1.5" fill="#00e0b0"/>
+                            
+                            <!-- Product Info -->
+                            <text x="190" y="90" fill="#ffffff" font-family="Inter" font-size="18" font-weight="700">iPhone 15 Pro Max</text>
+                            <text x="190" y="110" fill="#888" font-family="Inter" font-size="12">256GB • Titânio Natural</text>
+                            
+                            <!-- Status Badge -->
+                            <rect x="190" y="120" width="80" height="20" fill="#00e0b0" rx="10"/>
+                            <text x="230" y="133" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">✅ Disponível</text>
+                            
+                            <!-- Price -->
+                            <text x="190" y="160" fill="#888" font-family="Inter" font-size="12">Preço à vista</text>
+                            <text x="190" y="180" fill="#00e0b0" font-family="Inter" font-size="24" font-weight="800">R$ 8.999</text>
+                            <text x="270" y="180" fill="#00e0b0" font-family="Inter" font-size="16">,00</text>
+                            
+                            <!-- Payment Options -->
+                            <text x="190" y="205" fill="#888" font-family="Inter" font-size="10">Ou 10x de R$ 899,90</text>
+                            <text x="190" y="220" fill="#888" font-family="Inter" font-size="10">Entrada: R$ 1.000,00</text>
+                            
+                            <!-- Action Buttons -->
+                            <rect x="190" y="235" width="90" height="25" fill="#00e0b0" rx="12"/>
+                            <text x="235" y="250" fill="#000" font-family="Inter" font-size="11" text-anchor="middle">💬 WhatsApp</text>
+                            
+                            <rect x="290" y="235" width="80" height="25" fill="#2a2a2a" rx="12" stroke="#00e0b0" stroke-width="1"/>
+                            <text x="330" y="250" fill="#00e0b0" font-family="Inter" font-size="11" text-anchor="middle">📋 Detalhes</text>
+                        </svg>
+                    </div>
+                    <h3>Catálogo Digital</h3>
+                    <p>Apresentação profissional dos produtos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Warranty System Section -->
+    <section id="warranty" class="warranty">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sistema de Garantias e Prazos</h2>
+                <p class="section-subtitle">
+                    Controle completo de garantias, prazos de entrega e acompanhamento de status dos produtos
+                </p>
+            </div>
+            <div class="warranty-content">
+                <div class="warranty-mockup">
+                    <div class="mockup-screen">
+                        <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Background -->
+                            <rect width="500" height="400" fill="#1a1a1a" rx="12"/>
+                            
+                            <!-- Header -->
+                            <rect x="0" y="0" width="500" height="60" fill="#2a2a2a"/>
+                            <text x="20" y="35" fill="#ffffff" font-family="Inter" font-size="18" font-weight="600">🛡️ Sistema de Garantias - Wilker iPhones</text>
+                            <rect x="400" y="20" width="80" height="20" fill="#00e0b0" rx="10"/>
+                            <text x="440" y="32" fill="#000" font-family="Inter" font-size="10" text-anchor="middle">Novo Cadastro</text>
+                            
+                            <!-- Form Section -->
+                            <text x="20" y="90" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Cadastro de Garantia</text>
+                            
+                            <!-- Customer Info -->
+                            <rect x="20" y="105" width="220" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="30" y="115" fill="#888" font-family="Inter" font-size="10">Cliente</text>
+                            <text x="30" y="130" fill="#ffffff" font-family="Inter" font-size="12">João Silva - (73) 99999-9999</text>
+                            
+                            <rect x="260" y="105" width="220" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="270" y="115" fill="#888" font-family="Inter" font-size="10">Produto</text>
+                            <text x="270" y="130" fill="#ffffff" font-family="Inter" font-size="12">iPhone 15 Pro Max 256GB</text>
+                            
+                            <!-- Warranty Details -->
+                            <rect x="20" y="155" width="140" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="30" y="165" fill="#888" font-family="Inter" font-size="10">Data da Compra</text>
+                            <text x="30" y="180" fill="#ffffff" font-family="Inter" font-size="12">15/01/2024</text>
+                            
+                            <rect x="180" y="155" width="140" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="190" y="165" fill="#888" font-family="Inter" font-size="10">Prazo de Garantia</text>
+                            <text x="190" y="180" fill="#00e0b0" font-family="Inter" font-size="12" font-weight="600">12 meses</text>
+                            
+                            <rect x="340" y="155" width="140" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="350" y="165" fill="#888" font-family="Inter" font-size="10">Vencimento</text>
+                            <text x="350" y="180" fill="#ff6b6b" font-family="Inter" font-size="12" font-weight="600">15/01/2025</text>
+                            
+                            <!-- Status Section -->
+                            <text x="20" y="220" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Status e Acompanhamento</text>
+                            
+                            <rect x="20" y="235" width="460" height="50" fill="#2a2a2a" rx="8"/>
+                            <circle cx="40" cy="260" r="8" fill="#00e0b0"/>
+                            <text x="60" y="250" fill="#ffffff" font-family="Inter" font-size="12" font-weight="500">Garantia Ativa</text>
+                            <text x="60" y="265" fill="#888" font-family="Inter" font-size="10">Produto em perfeito funcionamento</text>
+                            <text x="60" y="275" fill="#00e0b0" font-family="Inter" font-size="10">Restam 11 meses e 15 dias</text>
+                            
+                            <!-- Action Buttons -->
+                            <rect x="350" y="245" width="60" height="20" fill="#00e0b0" rx="10"/>
+                            <text x="380" y="257" fill="#000" font-family="Inter" font-size="9" text-anchor="middle">Editar</text>
+                            
+                            <rect x="420" y="245" width="60" height="20" fill="#ff6b6b" rx="10"/>
+                            <text x="450" y="257" fill="#ffffff" font-family="Inter" font-size="9" text-anchor="middle">Acionar</text>
+                            
+                            <!-- Recent Activity -->
+                            <text x="20" y="315" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Atividades Recentes</text>
+                            
+                            <rect x="20" y="330" width="460" height="25" fill="#2a2a2a" rx="6"/>
+                            <circle cx="35" cy="342" r="4" fill="#00e0b0"/>
+                            <text x="50" y="340" fill="#ffffff" font-family="Inter" font-size="10">Garantia cadastrada</text>
+                            <text x="50" y="350" fill="#888" font-family="Inter" font-size="8">15/01/2024 às 14:30</text>
+                            
+                            <rect x="20" y="365" width="460" height="25" fill="#2a2a2a" rx="6"/>
+                            <circle cx="35" cy="377" r="4" fill="#888"/>
+                            <text x="50" y="375" fill="#ffffff" font-family="Inter" font-size="10">Cliente notificado por WhatsApp</text>
+                            <text x="50" y="385" fill="#888" font-family="Inter" font-size="8">15/01/2024 às 14:35</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="warranty-features">
+                    <div class="warranty-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3>🛡️ Controle de Garantias</h3>
+                        <p>Cadastre e acompanhe todas as garantias dos produtos vendidos com alertas automáticos de vencimento.</p>
+                    </div>
+                    <div class="warranty-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <h3>⏰ Gestão de Prazos</h3>
+                        <p>Controle prazos de entrega, reparos e trocas com notificações automáticas para você e seus clientes.</p>
+                    </div>
+                    <div class="warranty-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-bell"></i>
+                        </div>
+                        <h3>🔔 Alertas Inteligentes</h3>
+                        <p>Receba notificações automáticas sobre garantias próximas do vencimento e prazos importantes.</p>
+                    </div>
+                    <div class="warranty-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-history"></i>
+                        </div>
+                        <h3>📋 Histórico Completo</h3>
+                        <p>Mantenha um registro detalhado de todas as atividades relacionadas às garantias e prazos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Billing System Section -->
+    <section id="billing" class="billing-system">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Sistema de Cobrança Inteligente</h2>
+                <p class="section-subtitle">
+                    Gerencie parcelas e envie cobranças automáticas via WhatsApp com controle total de pagamentos
+                </p>
+            </div>
+            <div class="billing-content">
+                <div class="billing-mockup">
+                    <div class="mockup-header">
+                        <h3>💳 Tela de Cobrança de Parcelas</h3>
+                        <p>Sistema automatizado de cobrança com envio via WhatsApp</p>
+                    </div>
+                    <div class="billing-screen">
+                        <svg viewBox="0 0 500 400" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Screen Background -->
+                            <rect width="500" height="400" fill="#1a1a1a" rx="12"/>
+                            
+                            <!-- Header -->
+                            <rect x="0" y="0" width="500" height="60" fill="#2d3748" rx="12"/>
+                            <text x="20" y="25" fill="#ffffff" font-family="Inter" font-size="18" font-weight="600">💳 Sistema de Cobrança</text>
+                            <text x="20" y="45" fill="#a0aec0" font-family="Inter" font-size="12">Gestão de Parcelas e Cobranças</text>
+                            
+                            <!-- Client Info -->
+                            <text x="20" y="85" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Dados do Cliente</text>
+                            
+                            <rect x="20" y="95" width="220" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="30" y="105" fill="#888" font-family="Inter" font-size="10">Nome</text>
+                            <text x="30" y="120" fill="#ffffff" font-family="Inter" font-size="12">João Silva Santos</text>
+                            
+                            <rect x="260" y="95" width="220" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="270" y="105" fill="#888" font-family="Inter" font-size="10">WhatsApp</text>
+                            <text x="270" y="120" fill="#ffffff" font-family="Inter" font-size="12">(73) 99999-8888</text>
+                            
+                            <!-- Purchase Info -->
+                            <text x="20" y="160" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Informações da Compra</text>
+                            
+                            <rect x="20" y="170" width="140" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="30" y="180" fill="#888" font-family="Inter" font-size="10">Produto</text>
+                            <text x="30" y="195" fill="#ffffff" font-family="Inter" font-size="12">iPhone 15 Pro 128GB</text>
+                            
+                            <rect x="180" y="170" width="100" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="190" y="180" fill="#888" font-family="Inter" font-size="10">Valor Total</text>
+                            <text x="190" y="195" fill="#00e0b0" font-family="Inter" font-size="12" font-weight="600">R$ 6.500,00</text>
+                            
+                            <rect x="300" y="170" width="80" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="310" y="180" fill="#888" font-family="Inter" font-size="10">Parcelas</text>
+                            <text x="310" y="195" fill="#ffffff" font-family="Inter" font-size="12">10x</text>
+                            
+                            <rect x="400" y="170" width="80" height="35" fill="#2a2a2a" rx="6" stroke="#444" stroke-width="1"/>
+                            <text x="410" y="180" fill="#888" font-family="Inter" font-size="10">Valor Parcela</text>
+                            <text x="410" y="195" fill="#ffffff" font-family="Inter" font-size="12">R$ 650,00</text>
+                            
+                            <!-- Installments List -->
+                            <text x="20" y="235" fill="#ffffff" font-family="Inter" font-size="16" font-weight="600">Controle de Parcelas</text>
+                            
+                            <!-- Parcela 1 - Paga -->
+                            <rect x="20" y="245" width="460" height="25" fill="#2a2a2a" rx="6" stroke="#00e0b0" stroke-width="1"/>
+                            <circle cx="35" cy="257" r="4" fill="#00e0b0"/>
+                            <text x="50" y="255" fill="#ffffff" font-family="Inter" font-size="10">Parcela 1/10</text>
+                            <text x="50" y="265" fill="#00e0b0" font-family="Inter" font-size="8">✓ Paga em 15/01/2024</text>
+                            <text x="400" y="260" fill="#00e0b0" font-family="Inter" font-size="10" font-weight="600">R$ 650,00</text>
+                            
+                            <!-- Parcela 2 - Vencida -->
+                            <rect x="20" y="275" width="460" height="25" fill="#2a2a2a" rx="6" stroke="#ff6b6b" stroke-width="1"/>
+                            <circle cx="35" cy="287" r="4" fill="#ff6b6b"/>
+                            <text x="50" y="285" fill="#ffffff" font-family="Inter" font-size="10">Parcela 2/10</text>
+                            <text x="50" y="295" fill="#ff6b6b" font-family="Inter" font-size="8">⚠️ Venceu em 15/02/2024</text>
+                            <text x="400" y="290" fill="#ff6b6b" font-family="Inter" font-size="10" font-weight="600">R$ 650,00</text>
+                            
+                            <!-- Parcela 3 - Próxima -->
+                            <rect x="20" y="305" width="460" height="25" fill="#2a2a2a" rx="6" stroke="#ffd700" stroke-width="1"/>
+                            <circle cx="35" cy="317" r="4" fill="#ffd700"/>
+                            <text x="50" y="315" fill="#ffffff" font-family="Inter" font-size="10">Parcela 3/10</text>
+                            <text x="50" y="325" fill="#ffd700" font-family="Inter" font-size="8">📅 Vence em 15/03/2024</text>
+                            <text x="400" y="320" fill="#ffd700" font-family="Inter" font-size="10" font-weight="600">R$ 650,00</text>
+                            
+                            <!-- Action Buttons -->
+                            <rect x="20" y="345" width="100" height="30" fill="#ff6b6b" rx="15"/>
+                            <text x="70" y="365" fill="#ffffff" font-family="Inter" font-size="12" text-anchor="middle" font-weight="600">📱 Cobrar</text>
+                            
+                            <rect x="140" y="345" width="120" height="30" fill="#00e0b0" rx="15"/>
+                            <text x="200" y="365" fill="#000" font-family="Inter" font-size="12" text-anchor="middle" font-weight="600">✓ Marcar Pago</text>
+                            
+                            <rect x="280" y="345" width="100" height="30" fill="#4299e1" rx="15"/>
+                            <text x="330" y="365" fill="#ffffff" font-family="Inter" font-size="12" text-anchor="middle" font-weight="600">📊 Relatório</text>
+                            
+                            <rect x="400" y="345" width="80" height="30" fill="#805ad5" rx="15"/>
+                            <text x="440" y="365" fill="#ffffff" font-family="Inter" font-size="12" text-anchor="middle" font-weight="600">⚙️ Config</text>
+                        </svg>
+                    </div>
+                </div>
+                <div class="billing-features">
+                    <div class="billing-feature">
+                        <div class="feature-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>📱 Cobrança via WhatsApp</h3>
+                        <p>Envie cobranças automáticas via WhatsApp com mensagens personalizadas e links de pagamento.</p>
+                    </div>
+                    <div class="billing-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3>📅 Controle de Vencimentos</h3>
+                        <p>Acompanhe todas as parcelas com alertas automáticos de vencimento e status de pagamento.</p>
+                    </div>
+                    <div class="billing-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>📊 Relatórios Financeiros</h3>
+                        <p>Visualize relatórios completos de recebimentos, inadimplência e fluxo de caixa em tempo real.</p>
+                    </div>
+                    <div class="billing-feature">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>🤖 Automação Inteligente</h3>
+                        <p>Sistema automatizado que envia lembretes, cobranças e atualizações sem intervenção manual.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Custo de Produção</h2>
+                <p class="section-subtitle">
+                    Valores transparentes para desenvolvimento e manutenção do sistema
+                </p>
+            </div>
+            <div class="pricing-cards">
+                <div class="pricing-card featured">
+                    <div class="pricing-badge">Mais Popular</div>
+                    <div class="pricing-header">
+                        <h3>Criação do Sistema</h3>
+                        <div class="price">
+                            <span class="currency">R$</span>
+                            <span class="amount">4.000</span>
+                            <span class="period">,00</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Sistema completo personalizado</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Todas as funcionalidades incluídas</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Domínio próprio incluso</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>E-mail corporativo</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Treinamento completo</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Suporte na implementação</span>
+                        </div>
+                    </div>
+                    <div class="payment-info">
+                        <div class="payment-option">
+                            <i class="fas fa-credit-card"></i>
+                            <span>Parcelamento em até <strong>10x sem juros</strong> no cartão</span>
+                        </div>
+                        <div class="payment-note">
+                            <i class="fas fa-info-circle"></i>
+                            <span>Sinal de entrada obrigatório após aprovação</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/5573999792250?text=Quero contratar o sistema! Preciso de R$ 4.000 para criar meu sistema de gestão de iPhones." class="btn-pricing" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Quero meu sistema agora
+                    </a>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Manutenção Mensal</h3>
+                        <div class="price">
+                            <span class="currency">R$</span>
+                            <span class="amount">350</span>
+                            <span class="period">,00/mês</span>
+                        </div>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Hospedagem premium</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Suporte técnico 24/7</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Backups automáticos</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Atualizações constantes</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Melhorias e novas funcionalidades</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Monitoramento 24h</span>
+                        </div>
+                    </div>
+                    <div class="payment-info">
+                        <div class="payment-note">
+                            <i class="fas fa-calendar"></i>
+                            <span>Cobrança mensal após ativação do sistema</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/5573999792250?text=Quero saber mais sobre a manutenção mensal de R$ 350,00 do sistema." class="btn-pricing secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Saber mais
+                    </a>
+                </div>
+            </div>
+            <div class="pricing-highlight">
+                <h3>💡 Invista em tecnologia que transforma seu negócio</h3>
+                <p>Com o sistema, você terá controle total, aumentará suas vendas e profissionalizará sua loja de iPhones.</p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Final CTA Section -->
+    <section id="final-cta" class="final-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Sua loja merece tecnologia de ponta</h2>
+                <p class="cta-subtitle">Chegou a hora de evoluir e transformar seu negócio de iPhones</p>
+                <a href="https://wa.me/5573999792250?text=Quero contratar agora! Preciso transformar minha loja com o sistema de gestão de iPhones." class="btn-cta-final" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    Contratar agora
+                </a>
+                <div class="cta-guarantee">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Suporte completo e garantia de funcionamento</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+   						 <img src="wilker-logo.png" alt="Wilker iPhones" class="logo">
+  						  <h3>Sistema de Gestão de iPhones</h3>
+	</div>
+                <div class="footer-links">
+                    <div class="footer-section">
+                        <h4>Contato</h4>
+                        <a href="https://wa.me/5573999792250" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp
+                        </a>
+                        <a href="https://instagram.com/wilkeriphones" target="_blank">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                    </div>
+                    <div class="footer-section">
+                        <h4>Sistema</h4>
+                        <a href="#about">Funcionalidades</a>
+                        <a href="#demo">Demonstração</a>
+                        <a href="#pricing">Investimento</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Wilker iPhones. Todos os direitos reservados.</p>
+                </div>
+                <div class="footer-note">
+                    <p><strong>Importante:</strong> Este site é única e exclusivamente para apresentar o sistema.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="script-cobranca.js"></script>
+</body>
+</html>
